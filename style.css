@@ -1,0 +1,57 @@
+.white{
+    color: white;
+}
+.bg-blue{
+    background-color: blue;
+}
+.purple{
+    color: purple;
+}
+.font-48{
+    font-size: 48px;
+
+}
+.display-block{
+    display: block;
+}
+.padding-8{
+    padding: 8px 20px;
+}
+.display-flex{
+    display: flex;
+}
+
+.flex-col{
+    flex-direction: column;
+}
+.width-60{
+    width: 60%;
+}
+.width-40{
+    width: 40%;
+}
+.border{
+    border: 1px solid aqua;
+}
+
+.padding-4-16{
+    padding:16px 20px;
+}
+.justify-center{
+    justify-content: center;
+}
+.height{
+    height: 100vh;
+}
+.rounded{
+    border-radius: 5px;
+}
+.gap-8{
+    gap:8px;
+}
+.border-none{
+    border: none;
+}
+.gray{
+    color: gray;
+}
